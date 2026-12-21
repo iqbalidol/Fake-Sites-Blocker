@@ -1,35 +1,41 @@
 # 🛡️ Fake Sites Blocker
 
-Filter kustom AdGuard / uBlock Origin untuk memblokir domain palsu, *scam*, dan *phishing* yang meniru situs-situs populer.
+Custom AdGuard / uBlock Origin filter lists that block fake, scam, and phishing domains impersonating popular websites.
 
 ---
 
-## 📌 Daftar Filter yang Tersedia
+## 📌 About
 
-| Nama Filter | Deskripsi | Link Raw (Subscribe) |
+Many well-known sites have copycat domains that look almost identical to the real thing. They are often used for phishing, malware distribution, or fake downloads. This repository collects those impostor domains into ready-to-subscribe filter lists, so your ad blocker can block them automatically.
+
+---
+
+## 📋 Available Filter Lists
+
+| Filter Name | Description | Raw Link (Subscribe) |
 | :--- | :--- | :--- |
-| **Kuyhaa Fake Sites** | Blokir domain palsu & mirror bahaya peniru Kuyhaa | [Subscribe List](https://raw.githubusercontent.com/iqbalidol/Fake-Sites-Blocker/refs/heads/main/Kuyhaa-fakesite-blocker.txt) |
-| **Z-Library Fake Sites** | Blokir domain mirror palsu & penipuan Z-Library | [Subscribe List](https://raw.githubusercontent.com/iqbalidol/Fake-Sites-Blocker/refs/heads/main/Zlibrary-fakesite-blocker.txt) |
+| **Kuyhaa Fake Sites** | Blocks fake and dangerous mirror domains impersonating Kuyhaa | [Subscribe List](https://raw.githubusercontent.com/iqbalidol/Fake-Sites-Blocker/refs/heads/main/Kuyhaa-fakesite-blocker.txt) |
+| **Z-Library Fake Sites** | Blocks fake mirror domains and scams impersonating Z-Library | [Subscribe List](https://raw.githubusercontent.com/iqbalidol/Fake-Sites-Blocker/refs/heads/main/Zlibrary-fakesite-blocker.txt) |
 
 ---
 
-## 🚀 Cara Pemasangan
+## 🚀 Installation
 
 ### 1. AdGuard (Windows / Android / iOS / Browser Extension)
-1. Buka **AdGuard** > **Settings** > **Filters** (atau **Custom Filters**).
-2. Pilih **Add custom filter** / **Tambah filter kustom**.
-3. Tempelkan (*paste*) URL Raw dari daftar di atas.
-4. Klik **Next** lalu **Save**.
+1. Open **AdGuard** > **Settings** > **Filters** (or **Custom Filters**).
+2. Choose **Add custom filter**.
+3. Paste the raw URL of the list you want from the table above.
+4. Click **Next**, then **Save**.
 
 ### 2. uBlock Origin
-1. Buka **uBlock Origin Dashboard** (Settings).
-2. Masuk ke tab **Filter lists**.
-3. Gulir ke bagian paling bawah, centang opsi **Import...** di bawah kategori **Custom**.
-4. Tempelkan URL Raw ke kolom teks yang muncul.
-5. Klik **Apply changes** di sudut kiri atas.
+1. Open the **uBlock Origin Dashboard** (Settings).
+2. Go to the **Filter lists** tab.
+3. Scroll to the bottom and check **Import...** under the **Custom** section.
+4. Paste the raw URL into the text field that appears.
+5. Click **Apply changes** in the top-left corner.
 
 ---
 
-## 🤝 Kontribusi & Laporan Domain Baru
+## 🤝 Contributing & Reporting New Domains
 
-Jika kamu menemukan domain palsu baru yang belum masuk ke dalam daftar, silakan laporkan melalui fitur [Issues](https://github.com/iqbalidol/Fake-Sites-Blocker/issues) atau buat [Pull Request](https://github.com/iqbalidol/Fake-Sites-Blocker/pulls).
+If you find a new fake domain that isn't in the lists yet, please report it via [Issues](https://github.com/iqbalidol/Fake-Sites-Blocker/issues) or open a [Pull Request](https://github.com/iqbalidol/Fake-Sites-Blocker/pulls).
